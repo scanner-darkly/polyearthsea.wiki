@@ -16,9 +16,9 @@ this is polyphonic earthsea. it takes what was in ansible earthsea and expands i
 for main functionality please refer to [ansible earthsea manual](https://github.com/infovore/monome-docs/blob/aearthsea-docs/docs/modular/ansible/index.md#earthsea-grid) and [quick reference](https://llllllll.co/uploads/default/original/2X/1/1d5bd5f36f3a4e4d214853446d677719adf5602f.pdf)  
   
 new functionality in this version:  
-[[multiple pattern playback]]  
-[[i2c control and voice assignment]]  
-[[output parameters and modulation]]  
+- [[multiple pattern playback]]  
+- [[i2c control and voice assignment]]  
+- [[output parameters and modulation]]  
 
 please note this is an early beta, so there will be bugs  
 overview: https://vimeo.com/298904745  
