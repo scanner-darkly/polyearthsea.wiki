@@ -2,7 +2,7 @@ in order for white whale/meadowphysics/earthsea/ansible to be able to control er
   
 you can use one of the following:
 
-![](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/i2c_boards.jpg)
+![powered i2c boards](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/i2cboards.jpg)
 
 monome and [bpcmusic](https://store.bpcmusic.com/products/iibackpack) offered assembled boards before but they are sold out. at this point the only other option i'm aware of is the upcoming TELEXb module: https://store.bpcmusic.com/products/telexb  
   
