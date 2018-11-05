@@ -22,6 +22,7 @@ new functionality in this version:
 
 please note this is an early beta, so there will be bugs  
 you will need a powered i2c board: [[i2c set up]]  
+using with er-301: [[er-301 set up]]
   
 overview: https://vimeo.com/298904745  
 more videos coming
