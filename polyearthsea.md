@@ -21,5 +21,6 @@ new functionality in this version:
 - [[output parameters and modulation]]  
 
 please note this is an early beta, so there will be bugs  
+you will need a powered i2c board: [[i2c set up]]  
 overview: https://vimeo.com/298904745  
 more videos coming
