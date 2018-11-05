@@ -20,6 +20,9 @@ new functionality in this version:
 - [[i2c control and voice assignment]]  
 - [[output parameters and modulation]]  
 
+tips and tricks:
+- [[using patterns as xy pad controllers]]
+  
 you will need a powered i2c board: [[i2c set up]]  
 using with er-301: [[er-301 set up]]
   
