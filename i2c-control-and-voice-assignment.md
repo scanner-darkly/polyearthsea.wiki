@@ -14,7 +14,7 @@ in addition to note you can also map other voice parameters - key/x/y. this can 
   
 there are 2 more parameters - pattern start 1 (for patterns 1-8) and pattern start 2 (patterns 9-16). mapping these will generate a trigger at the assigned outputs when the mapped pattern starts - this could also be great with something like sample&hold modules to change modulation on every parameter.  
   
-this is quite a lot to remember! fear not - there is a reference built into the page itself. use one of the 2 help buttons (bottom row, 2nd buttom from the left and the rightmost button - they blink so easy to find). it will show you the parameter currently selected and which column is for which device.  
+this is quite a lot to remember! fear not - there is [a reference built into the page itself](https://www.instagram.com/p/BpvlPUyl1Io/). use one of the 2 help buttons (bottom row, 2nd buttom from the left and the rightmost button - they blink so easy to find). it will show you the parameter currently selected and which column is for which device.  
   
 you can also modulate parameters internally - this is what the 6th column is for. there are 8 mod buses which you can use to modulate output parameters such as octave or volume. see [[output parameters and modulation]] for more details.  
   
