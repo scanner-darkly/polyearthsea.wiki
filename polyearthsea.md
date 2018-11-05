@@ -20,9 +20,10 @@ new functionality in this version:
 - [[i2c control and voice assignment]]  
 - [[output parameters and modulation]]  
 
-please note this is an early beta, so there will be bugs  
 you will need a powered i2c board: [[i2c set up]]  
 using with er-301: [[er-301 set up]]
+  
+please note this is an early beta, so there will be bugs  
   
 overview: https://vimeo.com/298904745  
 more videos coming
