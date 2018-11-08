@@ -14,4 +14,5 @@ to do the latter:
 - each row represents an output - create a chord by choosing different octave/transpose values
   
 now if you play a single note it will be output as a chord.  
+  
 demo: https://www.instagram.com/p/Bpf42uuBhvu/
