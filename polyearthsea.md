@@ -23,6 +23,7 @@ new functionality in this version:
 tips and tricks:
 - [[using patterns as xy pad controllers]]
 - [[playing chords]]
+- [[adding variations]]
   
 you will need a powered i2c board: [[i2c set up]]  
 using with er-301: [[er-301 set up]]
