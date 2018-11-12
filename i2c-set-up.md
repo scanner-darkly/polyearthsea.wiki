@@ -3,7 +3,9 @@ in order for white whale/meadowphysics/earthsea/ansible to be able to control er
 you can use one of the following:
 
 ![powered i2c boards](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/i2cboards.jpg)
-
+  
+**make sure to mount the board so that there is no chance that something might accidentally touch any of the exposed pins!!**  
+  
 monome and [bpcmusic](https://store.bpcmusic.com/products/iibackpack) offered assembled boards before but they are sold out. at this point the only other option i'm aware of is the upcoming TELEXb module: https://store.bpcmusic.com/products/telexb  
   
 it's also possible to DIY one your self. detailed instructions are available here: https://github.com/monome/tt-busboard  
