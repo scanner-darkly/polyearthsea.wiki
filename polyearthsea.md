@@ -24,6 +24,7 @@ tips and tricks:
 - [[using patterns as xy pad controllers]]
 - [[playing chords]]
 - [[adding variations]]
+- [[resetting output parameters to default values]]
   
 you will need a powered i2c board: [[i2c set up]]  
 using with er-301: [[er-301 set up]]
