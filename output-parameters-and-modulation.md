@@ -1,6 +1,6 @@
 you can map a voice to multiple outputs that belong to multiple devices. you can control certain parameters on each one of those outputs individually. this is a powerful feature as you could create chords (where each note can have its own volume!), or modulate each parameter to create variations even with simplest sequences.  
   
-![](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/pes_outputs.jpg)
+![](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/devices.jpg)
   
 to open the output parameters page press on the voices button (left bottom corner button), hold it and then press the button above it. you select the device in the 2nd column from the left, and a parameter in the 3rd column. there are 4 devices: module / er-301 / just friends / txo. each device has a different number of parameters available - module can only output cv/gate, for instance, so doesn't have volume, and telexo has 3 extra parameters - waveform / attack / decay.  
   
