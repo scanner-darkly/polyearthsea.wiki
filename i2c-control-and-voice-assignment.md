@@ -1,6 +1,6 @@
 polyearthsea is able to directly control i2c devices (just friends, telexo, er-301). it will require a powered i2c board or [txb module](https://llllllll.co/t/telex-teletype-expanders/1379/856). it will NOT require a teletype, but you can have a teletype connected to the same bus, just try not to use i2c on both at the same time (although it might work).    
   
-![](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/pes_voices.jpg)
+![](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/voices.jpg)
   
 3rd column from the left selects voices for the current pattern. in this version you don't select voices for live playing anymore, it will always use the voices assigned to the current pattern. the 4th column from the left allows you to mute voices.
 
