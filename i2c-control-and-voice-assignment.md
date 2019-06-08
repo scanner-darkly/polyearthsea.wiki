@@ -10,7 +10,7 @@ you will also need to assign some voices to an i2c device. by default voices are
   
 for txo there are 2 columns because you can use it either as a sound source or a cv/gate source. you can also use just friends as either a sound source or an envelope generator - switch this with "jf mode" button.  
   
-in addition to note you can also map other voice parameters - key/x/y. this can be useful for modulating other parameters, such as filter cutoff. you can assign them to cv outputs or additional er-301 cvs or txo cv outputs.  
+in addition to note you can also map other voice parameters - key/x/y. this can be useful for modulating other parameters, such as filter cutoff. you can assign them to cv outputs or additional er-301 cvs or txo cv outputs. x and y will modulate parameters based on x and y coordinates, and key is the key number which increases from left to right and from bottom to top.  
   
 there are 2 more parameters - pattern start 1 (for patterns 1-8) and pattern start 2 (patterns 9-16). mapping these will generate a trigger at the assigned outputs when the mapped pattern starts - this could also be great with something like sample&hold modules to change modulation on every parameter.  
   
