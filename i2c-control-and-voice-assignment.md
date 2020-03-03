@@ -13,6 +13,8 @@ for txo there are 2 columns because you can use it either as a sound source or a
 in addition to note you can also map other voice parameters - key/x/y. this can be useful for modulating other parameters, such as filter cutoff. you can assign them to cv outputs or additional er-301 cvs or txo cv outputs. x and y will modulate parameters based on x and y coordinates, and key is the key number which increases from left to right and from bottom to top.  
   
 there are 2 more parameters - pattern start 1 (for patterns 1-8) and pattern start 2 (patterns 9-16). mapping these will generate a trigger at the assigned outputs when the mapped pattern starts - this could also be great with something like sample&hold modules to change modulation on every parameter.  
+
+if you run it on a module that has knobs (like earthsea), the knobs will be automatically mapped to mod buses starting with the first one - you should avoid assigning anything else to these mod buses since the values will get overwritten if you move knobs.
   
 this is quite a lot to remember! fear not - there is [a reference built into the page itself](https://www.instagram.com/p/BpvlPUyl1Io/). use one of the 2 help buttons (bottom row, 2nd buttom from the left and the rightmost button - they blink so easy to find). it will show you the parameter currently selected and which column is for which device.  
   
