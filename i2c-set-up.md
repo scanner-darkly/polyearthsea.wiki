@@ -2,7 +2,7 @@ in order for white whale/meadowphysics/earthsea/ansible to be able to control er
   
 you can use one of the following:
 
-![powered i2c boards](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/master/docs/images/i2cboards.jpg)
+![powered i2c boards](https://raw.githubusercontent.com/scanner-darkly/polyearthsea/main/docs/images/i2cboards.jpg)
   
 **make sure to mount the board so that there is no chance that something might accidentally touch any of the exposed pins!!**  
   
